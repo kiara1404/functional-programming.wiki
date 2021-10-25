@@ -6,3 +6,4 @@
 * waar cijfers gevraagd worden allemaal nummerieke waardes van maken `2e verdieping`, `2e` of `2` moet naar hetzelfde format
 * favoriete datum in tekst moet allemaal naar hetzelfde format. Sommigen hebben niet de juiste format gebruikt `Kerst` wordt `vijventwintig december tweeduizend eenentwintig`
 * Nutteloze vraag eruit filteren: `Kaas is ook een zoogdier?`
+* lege plek vervangen > n.v.t.
