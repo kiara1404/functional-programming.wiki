@@ -36,15 +36,27 @@ let huisDierenData = lowerCaseData.replace(lowerCaseData, 'favoHuisdier');
 // console.log(huisDierenData)```
 
 ```
-Het probleem hiermee was is dat ik uiteindelijk wel 'favoHuisdier' terug kreeg in de console maar het was niet aangepast in de dataset. Daarom vroeg ik Robert om hulp. 
+Het probleem hiermee was is dat ik uiteindelijk wel 'favoHuisdier' terug kreeg in de console maar het was niet aangepast in de dataset. Ik had hier een kort stappenplan geschreven:
+* loopen over de data
+* de vraag eruit halen
+* de vraag vervangen met camelcase naam
+* de dataset moet terug komen met vervangende naam
+
+Ik dacht dat ik moest beginnen met een for loop maar dit lukte niet. Daarom vroeg ik Robert om hulp. Hij kwam in ons supportgroepje om een heel stuk code te schrijven met een switch.
 
 ```js
+// Loop over alle data en pak ieder individueel object.
 alleData.forEach(singleData => {
-  //console.log('NIEUW OBJECT');
+  console.log('NIEUW OBJECT');
 
+// Definieer de nieuwe key, maar geef er nog geen variable aan
   let new_key;
 
+// Voor iedere key in het object, loop als een array
   Object.keys(singleData).forEach(singleQuestion => {
+// singleQuestion is een array met alle object "keys"
+
+// Afhankelijk van de key (singleQuestion, doe iets per verschillende vraag)
     switch (singleQuestion) {
       case 'Wat is je oogkleur?':
         new_key = 'oogkleur';
