@@ -117,4 +117,29 @@ function deleteUpperCase(string) {
 let result1 = deleteUpperCase(data[0]['huisdier']);
 //console.log(result1);
 ```
+```js
+function cleanHuisdier() {
+  let huisdierData = [];
+  toLowerCase.forEach(newData => {
+    if (newData.includes('dachshund')) {
+      newData = 'hond';
+      huisdierData.push(newData);
+    }
+    if (newData.startsWith('capricornis sumatraensis')) {
+      newData = 'geit';
+      huisdierData.push(newData);
+    }
+    if (newData.includes('hamster')) {
+      newData = 'hamster';
+      huisdierData.push(newData);
+    } else {
+      huisdierData.push(newData);
+    }
+  });
 
+  console.log(huisdierData);
+  console.log(huisdierData.length);
+}
+cleanHuisdier();
+
+```
