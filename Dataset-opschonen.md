@@ -19,6 +19,7 @@ const removeWhitespace = require('remove-whitespace');
 console.log(data[1]['Wat is je favoriete soort huisdier?']); 
 
 let alleData = data;
+```
 
 
 ### Veranderen van de zinnen naar woorden
