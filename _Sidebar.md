@@ -1,4 +1,4 @@
-**SURVEY DATA**
+**SURVEY DATA**      
 [Plan van aanpak](https://github.com/kiara1404/functional-programming/wiki/Plan-van-aanpak-Survey-Data)     
 [Oefenen cleanen]()     
 []()
