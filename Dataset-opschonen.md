@@ -22,7 +22,7 @@ let alleData = data;
 ```
 
 
-### Veranderen van de zinnen naar woorden
+#### Veranderen van de zinnen naar woorden
 Ik wilde als een van de eerste stappen graag de vragen transformeren naar duidelijke namen. Ik wist niet dat dit een hele grote uitdaging zou zijn. Ik heb eerst zelf lopen proberen maar liep toch al snel tegen wat problemen aan. Zoals je bijvoorbeeld hieronder kan zien, ben ik begonnen om de antwoorden uit huisdieren kolom naar allemaal kleine letters te veranderen. Vervolgens had ik een NPM pakketje gedownload die de spaties weghaald tussen zinnen. Vanuit daar wilde ik dan met .replace() de kolomnaam veranderen. 
 
 ```js
