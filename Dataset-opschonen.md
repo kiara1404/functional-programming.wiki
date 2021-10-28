@@ -117,6 +117,8 @@ function deleteUpperCase(string) {
 let result1 = deleteUpperCase(data[0]['huisdier']);
 //console.log(result1);
 ```
+
+#### Data in één kolom vervangen
 ```js
 function cleanHuisdier() {
   let huisdierData = [];
@@ -141,5 +143,5 @@ function cleanHuisdier() {
   console.log(huisdierData.length);
 }
 cleanHuisdier();
-
 ```
+Enige probleem is dat de lengte van de array voordat ik de functie 'cleanHuisdier()' uitvoer op 34 komt en erna op 36. Er zit ook twee keer 'geit' in nu terwijl die echt maar één keer moet voorkomen...
