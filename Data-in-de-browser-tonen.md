@@ -15,3 +15,22 @@ function index(req, res) {
 }
 ```
 
+```html
+
+<body>
+  <h1>Welke huisdieren zijn er?</h1>
+  <% for (var index = 0; index < data.length; index++) { %>
+
+  <p>
+    <%= data[index] %>
+  </p>
+
+  <% } %>
+
+
+  <div id="myData"></div>
+  <script src="dataset.js"></script>
+</body>
+
+```
+
