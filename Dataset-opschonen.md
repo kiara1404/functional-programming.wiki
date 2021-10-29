@@ -204,3 +204,20 @@ Ik wil nu dat elke eerste letter van de antwoorden een hoofdletter wordt. Ik ben
 ```js
 console.log(huisdierData[0].charAt(0).toUpperCase() + huisdierData[0].substring(1))
 ```
+
+Op basis van de for loop waarbij Robert eerder gehopen had, heb ik nu een functie geschreven waarvan de antwoorden van de kolom huisdier, allemaal met een hoofdletter starten.
+
+```js
+function capitalizeFirstLetter(string) {
+
+  let newString = string.charAt(0).toUpperCase() + string.substring(1);
+  return newString;
+}
+
+for (let i = 0; i < data.length; i++) {
+  huisdierData[i] = capitalizeFirstLetter(huisdierData[i])
+  
+}
+
+console.log(huisdierData)
+```
