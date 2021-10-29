@@ -200,3 +200,5 @@ function cleanHuisdier() {
 }
 cleanHuisdier();
 ```
+
+Ik loop nu tegen het probleem aan dat wanneer ik `console.log(data)` uitvoer, de aangepaste data niet in de dataset gepusht wordt maar alleen in een nieuwe array. Dus ik moet mijn code gaan herschrijven dat het wél in de dataset gepusht wordt.
