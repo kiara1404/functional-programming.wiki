@@ -200,5 +200,7 @@ function cleanHuisdier() {
 }
 cleanHuisdier();
 ```
-
-Ik loop nu tegen het probleem aan dat wanneer ik `console.log(data)` uitvoer, de aangepaste data niet in de dataset gepusht wordt maar alleen in een nieuwe array. Dus ik moet mijn code gaan herschrijven dat het wél in de dataset gepusht wordt.
+Ik wil nu dat elke eerste letter van de antwoorden een hoofdletter wordt. Ik ben begonnen met het uitproberen hoe dit voor één antwoord zou werken.
+```js
+console.log(huisdierData[0].charAt(0).toUpperCase() + huisdierData[0].substring(1))
+```
