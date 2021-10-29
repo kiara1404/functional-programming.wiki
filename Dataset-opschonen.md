@@ -210,8 +210,8 @@ Op basis van de for loop waarbij Robert eerder gehopen had, heb ik nu een functi
 ```js
 function capitalizeFirstLetter(string) {
 
-  let newString = string.charAt(0).toUpperCase() + string.substring(1);
-  return newString;
+  return string.charAt(0).toUpperCase() + string.substring(1);
+
 }
 
 for (let i = 0; i < data.length; i++) {
