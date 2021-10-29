@@ -144,4 +144,29 @@ function cleanHuisdier() {
 }
 cleanHuisdier();
 ```
-Enige probleem is dat de lengte van de array voordat ik de functie 'cleanHuisdier()' uitvoer op 34 komt en erna op 36. Er zit ook twee keer 'geit' in nu terwijl die echt maar één keer moet voorkomen...
+Enige probleem is dat de lengte van de array voordat ik de functie 'cleanHuisdier()' uitvoer op 34 komt en erna op 36. Er zit ook twee keer 'geit' in nu terwijl die echt maar één keer moet voorkomen... Ik heb aan Robert gevraagd waarom dit gebeurde en het was al snel duidelijk. Doordat ik meerdere `if statements` gebruikte in plaats van `else if`. Dus de statements kon aan meerdere voldoen en werd daardoor meerdere keren in de nieuwe array gepusht.
+
+```js
+function cleanHuisdier() {
+  let huisdierData = [];
+  toLowerCase.forEach(newData => {
+    if (newData.includes('dachshund')) {
+      newData = 'hond';
+      huisdierData.push(newData);
+    } else if (newData.includes('capricornis sumatraensis')) {
+      newData = 'geit';
+      huisdierData.push(newData);
+    } else if (newData.includes('of')) {
+      newData = 'hamster';
+      huisdierData.push(newData);
+    } else {
+      huisdierData.push(newData);
+    }
+    
+  });
+
+  console.log(huisdierData);
+  console.log(huisdierData.length);
+}
+cleanHuisdier();
+```
