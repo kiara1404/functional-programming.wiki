@@ -106,6 +106,7 @@ alleData.forEach(singleData => {
 });
 ```
 
+#### Hoofdletters verwijderen
 ```js
 // proberen .toLowerCase in functie te zetten maar deze werkt maar voor 1 value en niet voor allen in de kolom
 
@@ -117,6 +118,35 @@ function deleteUpperCase(string) {
 let result1 = deleteUpperCase(data[0]['huisdier']);
 //console.log(result1);
 ```
+
+Ik probeerde deze onderstaande code in een functie maar ik wist niet precies hoe. 
+```js
+let toLowerCase = data.map(answers => answers[onderwerpNaam].toLowerCase());
+// console.log(toLowerCase);
+```
+
+Ik had aan Robert gevraagd hoe ik dit het beste zou aanpakken en hij zei dat wanneer je onderstaand code gebruikt, je het beste een for loop kan gebruiken.
+```js
+// proberen .toLowerCase in functie te zetten maar deze werkt maar voor 1 value en niet voor allen in de kolom
+
+function deleteUpperCase(string) {
+  let newString = string.toLowerCase();
+  return newString;
+}
+
+let result1 = deleteUpperCase(data[0]['huisdier']);
+//console.log(result1);
+// -- begin for loop --
+for (let i = 0; i < data.length; i++) {
+  data[i].huisdier = deleteUpperCase(data[i].huisdier);
+}
+
+console.log('VANAF HIER');
+console.log(data);
+```
+
+
+
 
 #### Data in één kolom vervangen
 ```js
