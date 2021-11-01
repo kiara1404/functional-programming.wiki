@@ -4,7 +4,7 @@
 [Oefenen cleanen](https://github.com/kiara1404/functional-programming/wiki/Dataset-opschonen)     
 [Data in de browser](https://github.com/kiara1404/functional-programming/wiki/Data-in-de-browser-tonen)     
 
-### RIVM DATA
-[Onderwerp]()
-[Verbinden met API]()
-[Dataset verkennen]()
+### RIVM DATA     
+[Onderwerp]()     
+[Verbinden met API]()     
+[Dataset verkennen]()     
