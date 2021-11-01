@@ -15,7 +15,7 @@ console.log(getData(endpoint).then(response => {
 
 ```
 
-Nu kreeg ik het volgende in mijn terminal. 
+Nu kreeg ik het volgende in mijn terminal. Ik snapte hier helemaal niks van dus ik probeerde alle linkjes uit. Toen in de link met `untypedDataSet` probeerde, leek het al een wat duidelijkere dataset. Het vervolg hiervan kan je [hier](https://github.com/kiara1404/functional-programming/wiki/Dataset-verkennen) lezen.
 
 ```json
 {
