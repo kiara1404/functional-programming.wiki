@@ -14,3 +14,41 @@ console.log(getData(endpoint).then(response => {
 }))
 
 ```
+
+Nu kreeg ik het volgende in mijn terminal. 
+
+```json
+{
+  'odata.metadata': 'https://dataderden.cbs.nl/ODataApi/OData/50080NED/$metadata',
+  value: [
+    {
+      name: 'TableInfos',
+      url: 'https://dataderden.cbs.nl/ODataApi/OData/50080NED/TableInfos'
+    },
+    {
+      name: 'UntypedDataSet',
+      url: 'https://dataderden.cbs.nl/ODataApi/OData/50080NED/UntypedDataSet'
+    },
+    {
+      name: 'TypedDataSet',
+      url: 'https://dataderden.cbs.nl/ODataApi/OData/50080NED/TypedDataSet'
+    },
+    {
+      name: 'DataProperties',
+      url: 'https://dataderden.cbs.nl/ODataApi/OData/50080NED/DataProperties'
+    },
+    {
+      name: 'CategoryGroups',
+      url: 'https://dataderden.cbs.nl/ODataApi/OData/50080NED/CategoryGroups'
+    },
+    {
+      name: 'Persoonskenmerken',
+      url: 'https://dataderden.cbs.nl/ODataApi/OData/50080NED/Persoonskenmerken'
+    },
+    {
+      name: 'Perioden',
+      url: 'https://dataderden.cbs.nl/ODataApi/OData/50080NED/Perioden'
+    }
+  ]
+}
+```
