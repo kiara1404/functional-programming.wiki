@@ -1,10 +1,12 @@
-### SURVEY DATA    
+## Inhoudsopgave
+
+### Survey data    
      
 [Plan van aanpak](https://github.com/kiara1404/functional-programming/wiki/Plan-van-aanpak-Survey-Data)     
 [Oefenen cleanen](https://github.com/kiara1404/functional-programming/wiki/Dataset-opschonen)     
 [Data in de browser](https://github.com/kiara1404/functional-programming/wiki/Data-in-de-browser-tonen)     
 
-### RIVM DATA     
+### RIVM Data     
 [Onderwerp](https://github.com/kiara1404/functional-programming/wiki/Onderwerp)     
 [Verbinden met API](https://github.com/kiara1404/functional-programming/wiki/Verbinden-met-RIVM-API)     
 [Dataset verkennen](https://github.com/kiara1404/functional-programming/wiki/Dataset-verkennen)
