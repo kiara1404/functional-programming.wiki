@@ -2,7 +2,9 @@
 
 
 ### Technisch onderzoek     
-[Map() en Filter() in JavaScript](https://github.com/kiara1404/functional-programming/wiki/Map()-en-Filter()-in-JavaScript)
+[Map() en Filter() in JavaScript](https://github.com/kiara1404/functional-programming/wiki/Map()-en-Filter()-in-JavaScript)    
+[Promises](https://github.com/kiara1404/functional-programming/wiki/Promises)     
+[Async/Await]()    
 
 
 ### Survey data    
