@@ -2,7 +2,7 @@
 
 
 ### Technisch onderzoek     
-[]()
+[Map() en Filter() in JavaScript](https://github.com/kiara1404/functional-programming/wiki/Map()-en-Filter()-in-JavaScript)
 
 
 ### Survey data    
