@@ -2,7 +2,7 @@
 
 
 ### Technisch onderzoek     
-[Wat is Functional Programming?]()    
+[Wat is Functional Programming?](https://github.com/kiara1404/functional-programming/wiki/Functional-programming)    
 [Map() en Filter() in JavaScript](https://github.com/kiara1404/functional-programming/wiki/Map()-en-Filter()-in-JavaScript)    
 [Promises](https://github.com/kiara1404/functional-programming/wiki/Promises)     
    
