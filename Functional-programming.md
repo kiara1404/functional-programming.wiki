@@ -4,7 +4,7 @@ Functional Programming is een manier van programmeren waarbij functionaliteit vo
 ### Pure and impure functions
 Je spreekt van een `pure function` wanneer er geen onnodige code in een functie staat, zoals bijvoorbeeld een tussenstap waar een `console.log(value)` getoond wordt of het manipuleren van een variabel buiten de functie. Bij een pure function zullen die niet zijn. De voorbeelden hieronder zijn van https://www.sitepoint.com/what-is-functional-programming/
 
-### Impure
+#### Impure
 ```js
 let number = 2;
 
@@ -17,7 +17,7 @@ function squareNumber() {
 squareNumber();
 ```
 
-### Pure
+#### Pure
 ```js
 function squareNumber(number) {
   return number * number;
@@ -44,12 +44,27 @@ let myArr = [1, 2, 3];
 let myNewArr = myArr.slice(0, 2);
 // [1, 2]
 console.log(myArr);
-``z
+```
 
 ### First-class functions
+First class functions houdt in dat je de functies kan gebruiken zoals elk andere waarde. Je kan functies opslaan in variabelen of gebruiken als een argument in een andere functie:
+
+```js
+function sayHello() {
+   return "Hello, ";
+}
+function greeting(helloMessage, name) {
+  console.log(helloMessage() + name);
+}
+// Pass `sayHello` as an argument to `greeting` function
+greeting(sayHello, "JavaScript!");
+// Hello, JavaScript!
+```
 ### Higher order functions
+Higher order functions doen een van de twee dingen; ze nemen een andere functie als een parameter of ze returnen een functie. Er zijn veel ingebouwde higer order functies in JavaScript zoals map() en filter(). Meer informatie hierover kan je [hier](https://github.com/kiara1404/functional-programming/wiki/Map()-en-Filter()-in-JavaScript) lezen. 
 
 
 ### Bronnen
 
-https://github.com/cmda-tt/course-21-22/tree/main/fp/examples/functional-patterns
+https://github.com/cmda-tt/course-21-22/tree/main/fp/examples/functional-patterns 
+https://developer.mozilla.org/en-US/docs/Glossary/First-class_Function
