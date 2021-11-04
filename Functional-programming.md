@@ -66,5 +66,6 @@ Higher order functions doen een van de twee dingen; ze nemen een andere functie 
 
 ### Bronnen
 
-https://github.com/cmda-tt/course-21-22/tree/main/fp/examples/functional-patterns 
-https://developer.mozilla.org/en-US/docs/Glossary/First-class_Function
+C. (z.d.-a). course-21-22/fp/examples/functional-patterns at main · cmda-tt/course-21-22. GitHub. Geraadpleegd op 4 november 2021, van https://github.com/cmda-tt/course-21-22/tree/main/fp/examples/functional-patterns     
+C. (z.d.-b). course-21-22/fp/examples/functional-patterns at main · cmda-tt/course-21-22. GitHub. Geraadpleegd op 4 november 2021, van https://github.com/cmda-tt/course-21-22/tree/main/fp/examples/functional-patterns     
+First-class Function - MDN Web Docs Glossary: Definitions of Web-related terms | MDN. (2021, 8 oktober). MDN Web Docs. Geraadpleegd op 4 november 2021, van https://developer.mozilla.org/en-US/docs/Glossary/First-class_Function     
