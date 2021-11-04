@@ -26,8 +26,26 @@ function squareNumber(number) {
 squareNumber(2);
 ```
 
-Je ziet dus door `pure functions` toe te passen, de code automatisch een stuk korter is.
+Je ziet dus door `pure functions` toe te passen, de code automatisch een stuk korter is. Pure functions maken meestal ook geen gebruik van variabelen buiten hun eigen scope. Global scope variabelen en het aanpassen ervan zorgt ervoor dat je code onvoorspelbaar maakt.
+
 ### Immutability
+Immutability betekent letterlijk onveranderlijk. Dit komt aan bod wanneer je met data structuren werkt. Het houdt in dat je jouw data niet direct moet aanpassen. Wanneer je bepaalde methodes zoals splice() of pop() gebruikt, wordt de array direct aangepast. Wanneer je volgens FP werkt, is het de standaard om eerst een nieuwe array aan te maken en dan die methodes toe te passen.
+
+#### Directe aanpassing
+```js
+const myArr = [1, 2, 3];
+myArr.pop();
+// [1, 2]
+```
+
+#### Kopieren van array en dan aanpassen
+```js
+let myArr = [1, 2, 3];
+let myNewArr = myArr.slice(0, 2);
+// [1, 2]
+console.log(myArr);
+``z
+
 ### First-class functions
 ### Higher order functions
 
