@@ -112,3 +112,6 @@ parseData()
         console.log(err);
     })
 ```
+
+### Bronnen
+C. (z.d.-c). course-21-22/index.js at main · cmda-tt/course-21-22. GitHub. Geraadpleegd op 4 november 2021, van https://github.com/cmda-tt/course-21-22/blob/main/fp/examples/chaining-cleaning/index.js
